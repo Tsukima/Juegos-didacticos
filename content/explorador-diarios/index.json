@@ -1,5 +1,14 @@
 [
   {
+    "id": "explorador-diario-2026-12-03",
+    "fecha": "2026-12-03",
+    "titulo": "La nube que pidió una pausa",
+    "emoji": "☁️",
+    "edad_min": 8,
+    "edad_max": 12,
+    "archivo": "explorador-diario-2026-12-03.json"
+  },
+  {
     "id": "explorador-diario-2026-12-02",
     "fecha": "2026-12-02",
     "titulo": "La mochila de las preocupaciones",

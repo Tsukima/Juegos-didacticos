@@ -1,5 +1,12 @@
 [
   {
+    "id": "mini-diario-2026-12-03",
+    "fecha": "2026-12-03",
+    "titulo": "La nube que pidió una pausa",
+    "emoji": "☁️",
+    "archivo": "mini-diario-2026-12-03.json"
+  },
+  {
     "id": "mini-diario-2026-12-02",
     "fecha": "2026-12-02",
     "titulo": "La mochila de las preocupaciones",

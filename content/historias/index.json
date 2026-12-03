@@ -1182,5 +1182,21 @@
     "palabra_clave": "patrón",
     "imagen": "",
     "archivo": "semanal-puente-luminoso-231.json"
+  },
+  {
+    "id": "semanal-reloj-de-pausas-234",
+    "titulo": "El reloj de las pausas valientes · Episodio 234",
+    "nivel_lector": "avanzado",
+    "edad_min": 10,
+    "edad_max": 12,
+    "valor": "autocuidado",
+    "serie": "Expediciones de Tinkie",
+    "episodio": 234,
+    "genero": "aventura educativa",
+    "tema": "Hacer una pausa también forma parte de avanzar",
+    "sinopsis": "Hilito y Tinkie visitan el taller de los minutos, resuelven una dificultad con calma y practican autocuidado.",
+    "palabra_clave": "pausa",
+    "imagen": "",
+    "archivo": "semanal-reloj-de-pausas-234.json"
   }
 ]
