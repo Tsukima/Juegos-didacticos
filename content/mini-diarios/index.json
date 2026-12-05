@@ -1,5 +1,12 @@
 [
   {
+    "id": "mini-diario-2026-12-05",
+    "fecha": "2026-12-05",
+    "titulo": "Las huellas tranquilas",
+    "emoji": "🐾",
+    "archivo": "mini-diario-2026-12-05.json"
+  },
+  {
     "id": "mini-diario-2026-12-04",
     "fecha": "2026-12-04",
     "titulo": "El rugido pequeñito",
