@@ -1,5 +1,14 @@
 [
   {
+    "id": "explorador-diario-2026-12-06",
+    "fecha": "2026-12-06",
+    "titulo": "El semáforo interior",
+    "emoji": "🚦",
+    "edad_min": 8,
+    "edad_max": 12,
+    "archivo": "explorador-diario-2026-12-06.json"
+  },
+  {
     "id": "explorador-diario-2026-12-05",
     "fecha": "2026-12-05",
     "titulo": "Las huellas tranquilas",

@@ -1,5 +1,12 @@
 [
   {
+    "id": "mini-diario-2026-12-06",
+    "fecha": "2026-12-06",
+    "titulo": "El semáforo interior",
+    "emoji": "🚦",
+    "archivo": "mini-diario-2026-12-06.json"
+  },
+  {
     "id": "mini-diario-2026-12-05",
     "fecha": "2026-12-05",
     "titulo": "Las huellas tranquilas",
