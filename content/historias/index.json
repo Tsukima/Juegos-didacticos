@@ -400,6 +400,22 @@
     "archivo": "semanal-semillas-viajeras-232.json"
   },
   {
+    "id": "semanal-isla-de-turnos-235",
+    "titulo": "La isla de los buenos turnos · Episodio 235",
+    "nivel_lector": "inicial",
+    "edad_min": 6,
+    "edad_max": 8,
+    "valor": "cooperación",
+    "serie": "Expediciones de Tinkie",
+    "episodio": 235,
+    "genero": "aventura educativa",
+    "tema": "Un acuerdo justo permite disfrutar en equipo",
+    "sinopsis": "Turbo y Tinkie visitan la isla de los juegos cooperativos, resuelven una dificultad con calma y practican cooperación.",
+    "palabra_clave": "acuerdo",
+    "imagen": "",
+    "archivo": "semanal-isla-de-turnos-235.json"
+  },
+  {
     "id": "intermedio-huevo-dinosaurio",
     "titulo": "El huevo que hacía toc toc",
     "nivel_lector": "intermedio",
