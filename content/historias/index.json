@@ -1230,5 +1230,21 @@
     "palabra_clave": "pausa",
     "imagen": "",
     "archivo": "semanal-reloj-de-pausas-234.json"
+  },
+  {
+    "id": "semanal-nube-de-colores-237",
+    "titulo": "La nube que aprendió sus colores · Episodio 237",
+    "nivel_lector": "avanzado",
+    "edad_min": 10,
+    "edad_max": 12,
+    "valor": "educación emocional",
+    "serie": "Expediciones de Tinkie",
+    "episodio": 237,
+    "genero": "aventura educativa",
+    "tema": "Nombrar una emoción ayuda a comprender lo que necesitamos",
+    "sinopsis": "Goliat y Tinkie visitan el observatorio de las emociones, resuelven una dificultad con calma y practican educación emocional.",
+    "palabra_clave": "emoción",
+    "imagen": "",
+    "archivo": "semanal-nube-de-colores-237.json"
   }
 ]

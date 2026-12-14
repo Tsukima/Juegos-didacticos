@@ -1,5 +1,14 @@
 [
   {
+    "id": "explorador-diario-2026-12-14",
+    "fecha": "2026-12-14",
+    "titulo": "La piedra que escuchaba",
+    "emoji": "🪨",
+    "edad_min": 8,
+    "edad_max": 12,
+    "archivo": "explorador-diario-2026-12-14.json"
+  },
+  {
     "id": "explorador-diario-2026-12-13",
     "fecha": "2026-12-13",
     "titulo": "El semáforo interior",
