@@ -1,5 +1,12 @@
 [
   {
+    "id": "mini-diario-2026-12-15",
+    "fecha": "2026-12-15",
+    "titulo": "El hilo de la respiración",
+    "emoji": "🧵",
+    "archivo": "mini-diario-2026-12-15.json"
+  },
+  {
     "id": "mini-diario-2026-12-14",
     "fecha": "2026-12-14",
     "titulo": "La piedra que escuchaba",
