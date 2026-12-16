@@ -1,5 +1,14 @@
 [
   {
+    "id": "explorador-diario-2026-12-16",
+    "fecha": "2026-12-16",
+    "titulo": "La mochila de las preocupaciones",
+    "emoji": "🎒",
+    "edad_min": 8,
+    "edad_max": 12,
+    "archivo": "explorador-diario-2026-12-16.json"
+  },
+  {
     "id": "explorador-diario-2026-12-15",
     "fecha": "2026-12-15",
     "titulo": "El hilo de la respiración",
