@@ -416,6 +416,22 @@
     "archivo": "semanal-isla-de-turnos-235.json"
   },
   {
+    "id": "semanal-portal-cuidadoso-238",
+    "titulo": "El portal de la pregunta segura · Episodio 238",
+    "nivel_lector": "inicial",
+    "edad_min": 6,
+    "edad_max": 8,
+    "valor": "seguridad digital",
+    "serie": "Expediciones de Tinkie",
+    "episodio": 238,
+    "genero": "aventura educativa",
+    "tema": "Parar y pedir ayuda es una decisión digital segura",
+    "sinopsis": "Bruno y Tinkie visitan la ciudad digital, resuelven una dificultad con calma y practican seguridad digital.",
+    "palabra_clave": "privacidad",
+    "imagen": "",
+    "archivo": "semanal-portal-cuidadoso-238.json"
+  },
+  {
     "id": "intermedio-huevo-dinosaurio",
     "titulo": "El huevo que hacía toc toc",
     "nivel_lector": "intermedio",
