@@ -1,0 +1,104 @@
+{
+  "id": "semanal-mapa-de-sonidos-239",
+  "titulo": "El mapa de los sonidos escondidos · Episodio 239",
+  "nivel_lector": "intermedio",
+  "edad_min": 8,
+  "edad_max": 10,
+  "valor": "perseverancia",
+  "serie": "Expediciones de Tinkie",
+  "episodio": 239,
+  "genero": "aventura educativa",
+  "tema": "Dividir una dificultad en partes facilita continuar",
+  "sinopsis": "Lumo y Tinkie visitan la biblioteca sonora, resuelven una dificultad con calma y practican perseverancia.",
+  "imagen": "",
+  "palabra_clave": {
+    "palabra": "sílaba",
+    "silabas": [
+      "sí",
+      "la",
+      "ba"
+    ],
+    "definicion": "Cada golpe de voz con el que pronunciamos una palabra.",
+    "ejemplo_cuento": "Lumo usó «sílaba» para explicar una idea importante.",
+    "ejemplo_cotidiano": "Puedes practicar sílaba durante una tarea o un juego acompañado.",
+    "reto": "Busca hoy una ocasión segura para practicar sílaba.",
+    "pregunta": {
+      "enunciado": "¿Qué significa «sílaba»?",
+      "opciones": [
+        "Cada golpe de voz con el que pronunciamos una palabra.",
+        "Hacer todo con prisa",
+        "Evitar escuchar"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada golpe de voz con el que pronunciamos una palabra."
+    }
+  },
+  "paginas": [
+    "Lumo y Tinkie llegaron a la biblioteca sonora. Allí descubrieron un mapa que se completaba con sonidos y sílabas. Compararon lo que ya sabían con la nueva pista y explicaron sus razones.",
+    "Una palabra larga bloqueaba la pista. Antes de actuar, respiraron y observaron lo que ocurría. Cada integrante aportó una observación diferente y el grupo la recibió con respeto.",
+    "Tinkie escuchó todas las ideas. Lumo recordó la palabra «sílaba» y explicó por qué podía ayudarles. Compararon lo que ya sabían con la nueva pista y explicaron sus razones.",
+    "El equipo imaginó dos soluciones. Revisaron cuál era más tranquila, clara y segura antes de escoger. Cada integrante aportó una observación diferente y el grupo la recibió con respeto.",
+    "Separaron la palabra en partes y volvieron a leer. Cada paso pequeño permitió descubrir una pista nueva. Compararon lo que ya sabían con la nueva pista y explicaron sus razones.",
+    "Cuando algo cambió, ajustaron el plan, se ayudaron y comprobaron juntos el resultado. Cada integrante aportó una observación diferente y el grupo la recibió con respeto.",
+    "Al terminar, celebraron el esfuerzo. Dividir una dificultad en partes facilita continuar. Lumo guardó el aprendizaje para otra aventura. Compararon lo que ya sabían con la nueva pista y explicaron sus razones.",
+    "De regreso, Lumo escribió lo ocurrido con sus propias palabras. El equipo conversó sobre cómo aplicar perseverancia en casa, en clase y durante el próximo reto."
+  ],
+  "narracion": {
+    "formato": "audio/ogg; codecs=opus",
+    "voces": {
+      "narradora": "cálida y tranquila"
+    },
+    "tono_por_pagina": [
+      "curioso",
+      "tranquilo",
+      "tranquilo",
+      "tranquilo",
+      "tranquilo",
+      "tranquilo",
+      "tranquilo",
+      "reflexivo"
+    ],
+    "audio_por_pagina": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "preguntas": [
+    {
+      "enunciado": "¿Qué descubrieron al comenzar?",
+      "opciones": [
+        "un mapa que se completaba con sonidos y sílabas",
+        "Una carrera sin reglas",
+        "Un premio inesperado"
+      ],
+      "correcta": 0,
+      "explicacion": "Descubrieron un mapa que se completaba con sonidos y sílabas."
+    },
+    {
+      "enunciado": "¿Cómo avanzó el equipo?",
+      "opciones": [
+        "Sin mirar",
+        "separaron la palabra en partes y volvieron a leer",
+        "Abandonando la misión"
+      ],
+      "correcta": 1,
+      "explicacion": "El equipo separaron la palabra en partes y volvieron a leer."
+    },
+    {
+      "enunciado": "¿Qué aprendieron?",
+      "opciones": [
+        "Que siempre hay que competir",
+        "Que escuchar no sirve",
+        "Dividir una dificultad en partes facilita continuar"
+      ],
+      "correcta": 2,
+      "explicacion": "Dividir una dificultad en partes facilita continuar"
+    }
+  ]
+}

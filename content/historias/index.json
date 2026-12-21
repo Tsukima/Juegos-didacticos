@@ -848,6 +848,22 @@
     "archivo": "semanal-brujula-curiosa-236.json"
   },
   {
+    "id": "semanal-mapa-de-sonidos-239",
+    "titulo": "El mapa de los sonidos escondidos · Episodio 239",
+    "nivel_lector": "intermedio",
+    "edad_min": 8,
+    "edad_max": 10,
+    "valor": "perseverancia",
+    "serie": "Expediciones de Tinkie",
+    "episodio": 239,
+    "genero": "aventura educativa",
+    "tema": "Dividir una dificultad en partes facilita continuar",
+    "sinopsis": "Lumo y Tinkie visitan la biblioteca sonora, resuelven una dificultad con calma y practican perseverancia.",
+    "palabra_clave": "sílaba",
+    "imagen": "",
+    "archivo": "semanal-mapa-de-sonidos-239.json"
+  },
+  {
     "id": "el-mapa-de-las-palabras-perdidas",
     "titulo": "El mapa de las palabras perdidas",
     "nivel_lector": "avanzado",

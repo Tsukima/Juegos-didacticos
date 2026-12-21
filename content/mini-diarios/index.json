@@ -1,5 +1,12 @@
 [
   {
+    "id": "mini-diario-2026-12-21",
+    "fecha": "2026-12-21",
+    "titulo": "La piedra que escuchaba",
+    "emoji": "🪨",
+    "archivo": "mini-diario-2026-12-21.json"
+  },
+  {
     "id": "mini-diario-2026-12-20",
     "fecha": "2026-12-20",
     "titulo": "El semáforo interior",
