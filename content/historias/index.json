@@ -1278,5 +1278,21 @@
     "palabra_clave": "emoción",
     "imagen": "",
     "archivo": "semanal-nube-de-colores-237.json"
+  },
+  {
+    "id": "semanal-faro-de-ideas-240",
+    "titulo": "El faro de las ideas compartidas · Episodio 240",
+    "nivel_lector": "avanzado",
+    "edad_min": 10,
+    "edad_max": 12,
+    "valor": "trabajo en equipo",
+    "serie": "Expediciones de Tinkie",
+    "episodio": 240,
+    "genero": "aventura educativa",
+    "tema": "Las ideas crecen cuando colaboramos",
+    "sinopsis": "Tinkie y Tinkie visitan la bahía de las historias, resuelven una dificultad con calma y practican trabajo en equipo.",
+    "palabra_clave": "colaborar",
+    "imagen": "",
+    "archivo": "semanal-faro-de-ideas-240.json"
   }
 ]
