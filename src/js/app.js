@@ -98,7 +98,14 @@ async function render() {
   closeMobileMenu();
   const app = document.querySelector('#app');
   app.innerHTML = '<div class="card loading-card" role="status">Preparando la aventura…</div>';
-  const html = await view(params);
+  let html;
+  try {
+    html = await view(params);
+  } catch (error) {
+    // Un dato guardado o un contenido que falla no debe dejar la pantalla en «Preparando la aventura…».
+    console.error('No se pudo mostrar la pantalla', route, error);
+    html = `<div class="empty" role="alert"><h1>Esta pantalla no se ha podido abrir</h1><p>Tu progreso sigue guardado.</p><a class="button" href="#${route === 'misiones' ? 'lectura' : 'misiones'}">Ir a ${route === 'misiones' ? 'Lectura' : 'Misiones'}</a> <button class="button secondary" type="button" onclick="location.reload()">Volver a intentarlo</button></div>`;
+  }
   if (sequence !== renderSequence) return;
   app.innerHTML = html;
   document.querySelectorAll('[data-route]').forEach(link => {

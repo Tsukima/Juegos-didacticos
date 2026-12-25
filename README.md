@@ -4,7 +4,7 @@ Aplicación educativa de lectoescritura, bienestar emocional y seguridad digital
 
 ## Aplicación
 
-El código fuente está en `src/` y se compila con Vite. GitHub Actions instala las versiones fijadas en `package-lock.json`, genera `dist/` y lo publica automáticamente en GitHub Pages al actualizar `main`. La raíz contiene también la salida compilada para el despliegue estático de Hostinger.
+El código fuente está en `src/` y se compila con Vite. GitHub Actions instala las versiones fijadas en `package-lock.json`, genera `dist/` y lo publica automáticamente en GitHub Pages al actualizar `main`. La raíz contiene también la salida compilada, que es lo que Hostinger publica por Git en cada cambio de `main`. `npm run build:root` la actualiza; GitHub Actions lo hace automáticamente.
 
 ```sh
 npm ci

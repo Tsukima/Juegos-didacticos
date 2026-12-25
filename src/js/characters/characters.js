@@ -10,7 +10,7 @@ export const characters = {
   nova:{name:'Nova',role:'Exploradora digital',emoji:'🧑‍🚀',message:'Cada misión nos hace más fuertes.'},
   pizza:{name:'Mr. Pizza',role:'Detective de trampas',emoji:'🍕',message:'¿Podrás descubrir mi trampa antes de pulsar?'}
 };
-export const characterCard = key => { const c=characters[key]; return `<div class="character"><div class="avatar" aria-hidden="true">${c.emoji}</div><div><strong>${c.name}</strong><div class="muted">${c.message}</div></div></div>`; };
+export const characterCard = key => { const c=characters[key]||characters.kiwi; return `<div class="character"><div class="avatar" aria-hidden="true">${c.emoji}</div><div><strong>${c.name}</strong><div class="muted">${c.message}</div></div></div>`; };
 
 export const voiceProfiles = {
   kiwi:{rate:.94,pitch:1.18,voiceIndex:1,label:'Alegre'},
