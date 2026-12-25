@@ -80,3 +80,35 @@ jobs:
             api/audio/**
             audio/**
             .well-known/**
+
+  sync-root:
+    name: Actualizar la versión compilada de la raíz
+    # Hostinger publica por Git la raíz del repositorio, así que debe contener la última compilación.
+    needs: validate
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Preparar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Instalar dependencias
+        run: npm ci
+      - name: Compilar y copiar a la raíz
+        run: npm run build:root
+      - name: Guardar si hay cambios
+        run: |
+          git config user.name "tinkie-content-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html manifest.webmanifest sw.js .htaccess assets/ icons/ images/ api/
+          git diff --cached --quiet && echo "La raíz ya está al día." && exit 0
+          git commit -m "build: actualizar la versión publicada"
+          git pull --rebase origin main
+          git push origin HEAD:main
