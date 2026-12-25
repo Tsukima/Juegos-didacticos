@@ -1,5 +1,12 @@
 [
   {
+    "id": "mini-diario-2026-12-25",
+    "fecha": "2026-12-25",
+    "titulo": "El rugido pequeñito",
+    "emoji": "🦖",
+    "archivo": "mini-diario-2026-12-25.json"
+  },
+  {
     "id": "mini-diario-2026-12-24",
     "fecha": "2026-12-24",
     "titulo": "La nube que pidió una pausa",
