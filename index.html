@@ -9,11 +9,12 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Tinkie">
   <meta name="description" content="Tinkie, aventuras cortas para leer, crecer y navegar con seguridad.">
+  <meta name="referrer" content="same-origin">
   <title>Tinkie · Tu aventura de lectura</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="apple-touch-icon" href="./icons/tinkie-192.png">
-  <script type="module" crossorigin src="./assets/index-C9ouPVOH.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DUQmmH0x.css">
+  <script type="module" crossorigin src="./assets/index-BVeHLF9H.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DGGLZcV0.css">
 </head>
 <body>
   <a class="skip-link" href="#app">Saltar al contenido</a>
@@ -23,6 +24,7 @@
     <a class="brand" href="#inicio" aria-label="Tinkie, inicio"><span class="brand-mark">🦜</span><span>Tinkie</span><small>Aprende jugando</small></a>
     <div class="top-actions">
       <div class="streak" title="Racha actual"><span aria-hidden="true">🔥</span> <strong id="streak-count">0</strong></div>
+      <button class="icon-button" id="companion-toggle" type="button" title="Cambiar compañero"><span aria-hidden="true">🧭</span> <span>Compañero</span></button>
       <button class="account-button" id="account-button" type="button" aria-haspopup="dialog"><span aria-hidden="true">👤</span><span id="account-label">Entrar</span></button>
       <button class="icon-button" id="focus-toggle" aria-pressed="false" title="Modo foco">◉ <span>Foco</span></button>
     </div>
@@ -30,8 +32,11 @@
   <div class="shell">
     <nav class="sidebar" aria-label="Navegación principal">
       <a href="#inicio" data-route="inicio"><span>🏡</span> Inicio</a>
+      <a href="#mini" data-route="mini"><span>🦕</span> Mini</a>
+      <a href="#equipo" data-route="equipo"><span>🏎️</span> Equipo</a>
       <a href="#misiones" data-route="misiones"><span>🗺️</span> Misiones</a>
       <a href="#lectura" data-route="lectura"><span>📖</span> Lectura</a>
+      <a href="#comics" data-route="comics"><span>💥</span> Cómics</a>
       <a href="#logros" data-route="logros"><span>🏆</span> Logros</a>
       <a class="nav-secondary" href="#valores" data-route="valores"><span>💛</span> Valores</a>
       <a class="nav-secondary" href="#seguridad" data-route="seguridad"><span>🛡️</span> Seguridad</a>
@@ -44,6 +49,9 @@
   <nav class="mobile-more-menu" id="mobile-more-menu" aria-label="Más apartados" aria-hidden="true">
     <div class="mobile-menu-heading"><strong>Más lugares</strong><button id="mobile-menu-close" type="button" aria-label="Cerrar">×</button></div>
     <a href="#valores" data-route="valores"><span>💛</span><div><strong>Valores</strong><small>Respeto, empatía y confianza</small></div></a>
+    <a href="#equipo" data-route="equipo"><span>🏎️</span><div><strong>Equipo Tinkie</strong><small>Emociones y compañeros</small></div></a>
+    <a href="#logros" data-route="logros"><span>🏆</span><div><strong>Logros</strong><small>Estrellas, puntos y avances</small></div></a>
+    <a href="#comics" data-route="comics"><span>💥</span><div><strong>Cómics</strong><small>Tres capítulos nuevos cada miércoles</small></div></a>
     <a href="#seguridad" data-route="seguridad"><span>🛡️</span><div><strong>Seguridad digital</strong><small>Aprende a protegerte con Mr. Pizza</small></div></a>
     <a href="#adultos" data-route="adultos"><span>👨‍👩‍👦</span><div><strong>Panel familiar</strong><small>Progreso, audios y preferencias</small></div></a>
     <button class="install-app-button" id="install-app" type="button" hidden><span>📲</span><div><strong>Instalar Tinkie</strong><small>Añadir la aplicación a este teléfono</small></div></button>
@@ -60,7 +68,7 @@
       </div>
       <form id="auth-form">
         <label>Correo electrónico<input id="auth-email" type="email" autocomplete="email" required></label>
-        <label>Contraseña<input id="auth-password" type="password" autocomplete="current-password" minlength="6" required></label>
+        <label>Contraseña<input id="auth-password" type="password" autocomplete="current-password" minlength="10" required></label>
         <button class="button primary auth-submit" id="auth-submit" type="submit">Entrar</button>
       </form>
       <button class="auth-reset" id="auth-reset" type="button">He olvidado mi contraseña</button>
@@ -74,8 +82,8 @@
     <section id="auth-recovery-view" hidden>
       <p>Escribe una contraseña segura que puedas recordar.</p>
       <form id="recovery-form">
-        <label>Nueva contraseña<input id="recovery-password" type="password" autocomplete="new-password" minlength="6" required></label>
-        <label>Repite la contraseña<input id="recovery-password-confirm" type="password" autocomplete="new-password" minlength="6" required></label>
+        <label>Nueva contraseña<input id="recovery-password" type="password" autocomplete="new-password" minlength="10" required></label>
+        <label>Repite la contraseña<input id="recovery-password-confirm" type="password" autocomplete="new-password" minlength="10" required></label>
         <button class="button primary auth-submit" id="recovery-submit" type="submit">Guardar contraseña</button>
       </form>
     </section>

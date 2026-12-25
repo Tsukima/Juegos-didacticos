@@ -3,14 +3,14 @@ export const characters = {
   coco:{name:'Pepito',role:'Compañero fiel',emoji:'🐕',message:'Me quedo contigo mientras lo intentas.'},
   lumo:{name:'Lumo',role:'Explorador paciente',emoji:'🐺',message:'Vamos paso a paso. Yo sigo tu ritmo.'},
   mia:{name:'Mía',role:'Detective curiosa',emoji:'🐈',message:'Cada palabra es una pista nueva.'},
-  roki:{name:'Roki',role:'Kaiju protector',emoji:'🦖',message:'Somos fuertes cuando avanzamos con calma.'},
-  hilito:{name:'Hilito',role:'Héroe amable',emoji:'🕷️',message:'Si trabajamos juntos, encontraremos el camino.'},
-  turbo:{name:'Turbo',role:'Explorador veloz',emoji:'🦔',message:'Podemos ir rápido, parar y volver a intentarlo.'},
-  teo:{name:'Teo',role:'Mentor constructor',emoji:'🧑‍🌾',message:'Las palabras se construyen pieza a pieza.'},
+  roki:{name:'Roki',role:'Dinosaurio protector',emoji:'🦕',message:'Somos fuertes cuando avanzamos con calma.'},
+  hilito:{name:'Hilito',role:'Tejedor de puentes',emoji:'🕷️',message:'Si trabajamos juntos, encontraremos el camino.'},
+  turbo:{name:'Turbo',role:'Explorador de caminos',emoji:'🦔',message:'Podemos ir rápido, parar y volver a intentarlo.'},
+  teo:{name:'Teo',role:'Castor constructor',emoji:'🦫',message:'Las palabras se construyen pieza a pieza.'},
   nova:{name:'Nova',role:'Exploradora digital',emoji:'🧑‍🚀',message:'Cada misión nos hace más fuertes.'},
   pizza:{name:'Mr. Pizza',role:'Detective de trampas',emoji:'🍕',message:'¿Podrás descubrir mi trampa antes de pulsar?'}
 };
-export const characterCard = key => { const c=characters[key]; return `<div class="character"><div class="avatar" aria-hidden="true">${c.emoji}</div><div><strong>${c.name}</strong><div class="muted">${c.message}</div></div></div>`; };
+export const characterCard = key => { const c=characters[key]||characters.kiwi; return `<div class="character"><div class="avatar" aria-hidden="true">${c.emoji}</div><div><strong>${c.name}</strong><div class="muted">${c.message}</div></div></div>`; };
 
 export const voiceProfiles = {
   kiwi:{rate:.94,pitch:1.18,voiceIndex:1,label:'Alegre'},

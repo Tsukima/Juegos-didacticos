@@ -12,7 +12,7 @@ const stories={
   coco:{origin:'Pepito acompañaba a los exploradores que se sentían solos en caminos nuevos.',reason:'Está en Tinkie para ofrecer compañía fiel y hacer que pedir ayuda resulte más fácil.'},
   lumo:{origin:'Lumo descubrió que observar la Luna con paciencia revela detalles que la prisa esconde.',reason:'Está en el equipo para aportar serenidad y avanzar al ritmo que cada niño necesita.'},
   mia:{origin:'Mía convertía cada ruido, letra y huella en una pista para investigar.',reason:'Está en Tinkie para despertar la curiosidad y transformar las dudas en pequeños misterios.'},
-  roki:{origin:'Roki es un pequeño kaiju que aprendió que la verdadera fuerza también sabe detenerse y cuidar.',reason:'Está en el equipo para proteger, dar seguridad y ayudar a expresar emociones grandes sin miedo.'},
+  roki:{origin:'Roki es un pequeño dinosaurio que aprendió que la verdadera fuerza también sabe detenerse y cuidar.',reason:'Está en el equipo para proteger, dar seguridad y ayudar a expresar emociones grandes sin miedo.'},
   hilito:{origin:'Hilito construía puentes suaves para que los animales pequeños pudieran cruzar juntos.',reason:'Está en Tinkie para enseñar cooperación, turnos y soluciones amables.'},
   turbo:{origin:'Turbo quería llegar siempre primero, hasta que descubrió que frenar y mirar también forma parte de la aventura.',reason:'Está en el equipo para canalizar la energía, moverse con seguridad y celebrar el autocontrol.'}
 };
