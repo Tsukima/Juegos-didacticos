@@ -432,6 +432,22 @@
     "archivo": "semanal-portal-cuidadoso-238.json"
   },
   {
+    "id": "semanal-puente-luminoso-241",
+    "titulo": "El puente de las luces tranquilas · Episodio 241",
+    "nivel_lector": "inicial",
+    "edad_min": 6,
+    "edad_max": 8,
+    "valor": "atención",
+    "serie": "Expediciones de Tinkie",
+    "episodio": 241,
+    "genero": "aventura educativa",
+    "tema": "Observar con atención ayuda a decidir con calma",
+    "sinopsis": "Roki y Tinkie visitan el valle luminoso, resuelven una dificultad con calma y practican atención.",
+    "palabra_clave": "patrón",
+    "imagen": "",
+    "archivo": "semanal-puente-luminoso-241.json"
+  },
+  {
     "id": "intermedio-huevo-dinosaurio",
     "titulo": "El huevo que hacía toc toc",
     "nivel_lector": "intermedio",
