@@ -880,6 +880,22 @@
     "archivo": "semanal-mapa-de-sonidos-239.json"
   },
   {
+    "id": "semanal-semillas-viajeras-242",
+    "titulo": "Las semillas viajeras · Episodio 242",
+    "nivel_lector": "intermedio",
+    "edad_min": 8,
+    "edad_max": 10,
+    "valor": "paciencia",
+    "serie": "Expediciones de Tinkie",
+    "episodio": 242,
+    "genero": "aventura educativa",
+    "tema": "Cada ser vivo necesita tiempo y cuidado para crecer",
+    "sinopsis": "Hilito y Tinkie visitan el jardín del cielo, resuelven una dificultad con calma y practican paciencia.",
+    "palabra_clave": "germinar",
+    "imagen": "",
+    "archivo": "semanal-semillas-viajeras-242.json"
+  },
+  {
     "id": "el-mapa-de-las-palabras-perdidas",
     "titulo": "El mapa de las palabras perdidas",
     "nivel_lector": "avanzado",
