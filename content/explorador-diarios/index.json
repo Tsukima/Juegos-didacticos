@@ -1,5 +1,14 @@
 [
   {
+    "id": "explorador-diario-2027-01-01",
+    "fecha": "2027-01-01",
+    "titulo": "El rugido pequeñito",
+    "emoji": "🦖",
+    "edad_min": 8,
+    "edad_max": 12,
+    "archivo": "explorador-diario-2027-01-01.json"
+  },
+  {
     "id": "explorador-diario-2026-12-31",
     "fecha": "2026-12-31",
     "titulo": "La nube que pidió una pausa",
