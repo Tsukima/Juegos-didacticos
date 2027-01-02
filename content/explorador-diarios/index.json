@@ -1,5 +1,14 @@
 [
   {
+    "id": "explorador-diario-2027-01-02",
+    "fecha": "2027-01-02",
+    "titulo": "Las huellas tranquilas",
+    "emoji": "🐾",
+    "edad_min": 8,
+    "edad_max": 12,
+    "archivo": "explorador-diario-2027-01-02.json"
+  },
+  {
     "id": "explorador-diario-2027-01-01",
     "fecha": "2027-01-01",
     "titulo": "El rugido pequeñito",
